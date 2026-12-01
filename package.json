@@ -18,5 +18,8 @@
   "bugs": {
     "url": "https://github.com/rishabhssworld/paws-haven/issues"
   },
-  "homepage": "https://github.com/rishabhssworld/paws-haven#readme"
+  "homepage": "https://github.com/rishabhssworld/paws-haven#readme",
+  "dependencies": {
+    "lodash": "^4.18.1"
+  }
 }
